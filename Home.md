@@ -1,4 +1,5 @@
 # Welcome to RateMyClub!
+<img width="234" alt="logo" src="https://user-images.githubusercontent.com/61819445/225788722-85001184-c8a2-43eb-b5fb-892a15b12644.png">
 
 ### This is your one-stop shop to find your home within our Bruin Community.
 As a user, you can search and filter through clubs on campus, read and write reviews, and bookmark clubs you like to your profile.
