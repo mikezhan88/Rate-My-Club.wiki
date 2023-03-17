@@ -10,6 +10,8 @@ As a club, you can view all other clubs and create a club page tailored to your 
 
 Insert installation instruction.
 
+### How to use the page
+
 ### How to use the page as a club
 
 ### How to use the page as a user
