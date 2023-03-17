@@ -1,4 +1,4 @@
-# # Welcome to RateMyClub!
+# Welcome to RateMyClub!
 
 ### This is your one-stop shop to find your home within our Bruin Community.
 As a user, you can search and filter through clubs on campus, read and write reviews, and bookmark clubs you like to your profile.
