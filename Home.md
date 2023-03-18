@@ -39,5 +39,24 @@ To view a club page, users can click a specific club card. All club pages displa
 
 ### How to use the page as a club
 
+All clubs have access to all the functionalities listed in the user section, along with the option to register their club.
+
+If a club clicks the register button on the right of the navigation bar, they will have the option to register a club.
+
+![registerclub](https://user-images.githubusercontent.com/61819445/226142785-e255da80-637b-4e17-a840-45c6f4ce6365.jpeg)
+
+Here, clubs can enter all the information that will be displayed on their club page: club name, email, website, tags, description, and will have the option to select their club size and commitment level from set options.
+
+![PNG image](https://user-images.githubusercontent.com/61819445/226142799-1164b557-7d22-4dda-9fb1-02e41f067051.jpeg)
+
 
 ### How to use the page as a student
+
+Like clubs, all students (logged-in or not) have access to all the functionalities listed in the user section, along with the ability to post club reviews and ability to log in and have a profile page. Students can log in via the log in button on the right of the navigation bar. This will redirect them to our login page, where students can login with their google login credentials. 
+
+Once logged on, students will be redirected to their profile page. Students can always access their profile from the profile figure on the top right of the navigation bar and the profile button from the landing page.
+On a their profile page, students can see all the clubs they have bookmarked and an array of all the reviews they have left.
+
+RateMyClub supports functionality for both logged-in and not logged-in students. All students have the option to add reviews from any club page. Note: If a user is not logged in, their review will post as anonymous.
+
+
