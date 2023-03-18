@@ -12,8 +12,8 @@ Insert installation instruction.
 
 ### How to use the page
 
-Upon entering the site, all users (students and clubs) will be directed to the landing page.
-![landingpage](https://user-images.githubusercontent.com/61819445/226140279-4aafdc82-4c8e-41ea-8fc1-8b77f7a3c73b.jpg)
+Upon entering the site, all users (students and clubs) will be directed to the landing page. Users can always redirect to the landing page by clicking on the club nested in the left of the navigation bar.
+![landingpage](https://user-images.githubusercontent.com/61819445/226142412-d3cfad55-7538-4ab4-8b6b-3573acd7ae7e.JPEG)
 
 To be able to view, filter and search between all clubs, users can select the all clubs or search buttons (highlighted and circled below).
 ![allclubsredirect](https://user-images.githubusercontent.com/61819445/226140616-b2dd9b90-966b-4811-859b-e8454a1c7e17.JPEG)
@@ -37,9 +37,7 @@ To view a club page, users can click a specific club card. All club pages displa
 ![1FCEA94B-2743-4DCA-9500-360EDF2AD1A9](https://user-images.githubusercontent.com/61819445/226142289-2bcc34cc-865a-4c17-ae85-d9537e1f523b.jpg)
 
 
-
-
-
 ### How to use the page as a club
+
 
 ### How to use the page as a student
