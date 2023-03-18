@@ -54,9 +54,16 @@ Here, clubs can enter all the information that will be displayed on their club p
 
 Like clubs, all students (logged-in or not) have access to all the functionalities listed in the user section, along with the ability to post club reviews and ability to log in and have a profile page. Students can log in via the log in button on the right of the navigation bar. This will redirect them to our login page, where students can login with their google login credentials. 
 
+![loggingin](https://user-images.githubusercontent.com/61819445/226143198-ade68d14-7b7d-4e0c-aead-c9ad63d7d78a.jpg)
+
+
 Once logged on, students will be redirected to their profile page. Students can always access their profile from the profile figure on the top right of the navigation bar and the profile button from the landing page.
-On a their profile page, students can see all the clubs they have bookmarked and an array of all the reviews they have left.
+On a their profile page, students can see all the clubs they have bookmarked and an array of all the reviews they have posted.
+
+![profile](https://user-images.githubusercontent.com/61819445/226143235-aa6d4641-d8f5-40dd-9081-86fc9d363fea.jpeg)
 
 RateMyClub supports functionality for both logged-in and not logged-in students. All students have the option to add reviews from any club page. Note: If a user is not logged in, their review will post as anonymous.
+
+
 
 
