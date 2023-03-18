@@ -25,12 +25,16 @@ This will redirect users to the all clubs page.
 Here users have the option to search for a specific club (Figure A) or filter between club size and commitment (Figure B).
 
 ![allclubssearch](https://user-images.githubusercontent.com/61819445/226140993-0ffcb50a-e665-4ef5-ba48-94a4b0fd8a4d.JPEG)
-                          Figure A
+Figure A
 
 ![allclubsfilter](https://user-images.githubusercontent.com/61819445/226140999-cd93c885-0879-4d6b-a518-c308aa237df7.JPEG)
-                          Figure B
+Figure B
 
 
+
+To view a club page, users can click a specific club card. All club pages display club name, club website, club tags, club description, and all club reviews.
+
+![1FCEA94B-2743-4DCA-9500-360EDF2AD1A9](https://user-images.githubusercontent.com/61819445/226142289-2bcc34cc-865a-4c17-ae85-d9537e1f523b.jpg)
 
 
 
