@@ -64,6 +64,7 @@ On a their profile page, students can see all the clubs they have bookmarked and
 
 RateMyClub supports functionality for both logged-in and not logged-in students. All students have the option to add reviews from any club page. Note: If a user is not logged in, their review will post as anonymous.
 
+![editreview](https://user-images.githubusercontent.com/61819445/226143418-55541f02-ecab-48b2-ac14-b5e0e2f16bce.jpg)
 
 
 
