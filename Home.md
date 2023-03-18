@@ -19,12 +19,16 @@ To be able to view, filter and search between all clubs, users can select the al
 ![allclubsredirect](https://user-images.githubusercontent.com/61819445/226140616-b2dd9b90-966b-4811-859b-e8454a1c7e17.JPEG)
 
 This will redirect users to the all clubs page. 
+
 ![allclubsJPEG](https://user-images.githubusercontent.com/61819445/226140933-2ed4fded-528d-4122-9bd7-a92c9c264445.JPEG)
+
 Here users have the option to search for a specific club (Figure A) or filter between club size and commitment (Figure B).
+
 ![allclubssearch](https://user-images.githubusercontent.com/61819445/226140993-0ffcb50a-e665-4ef5-ba48-94a4b0fd8a4d.JPEG)
-Figure A
+                          Figure A
+
 ![allclubsfilter](https://user-images.githubusercontent.com/61819445/226140999-cd93c885-0879-4d6b-a518-c308aa237df7.JPEG)
-Figure B
+                          Figure B
 
 
 
